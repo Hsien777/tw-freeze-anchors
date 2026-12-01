@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-30",
+  "cycle_id": "TW-PAPER-2026-11-30-v1",
+  "risk_review_path": "risk/TW-PAPER-2026-11-30-HEAD-001-review.json",
+  "risk_review_sha256": "27d36fa3080af68ba67a948ec4578d8dd57c607a19221836f7128f6b3eca9464",
+  "frozen_at": "2026-11-30T07:21:06+08:00",
+  "decision_sha256": "c0747fec938cb97bc6225f0014f035ba40dfcd443ccdf4bc7a2a2666821d70a2",
+  "result": "ACCEPTED_NO_ORDERS",
+  "recorded_by": "玄參",
+  "authority": "耀賢 2026-11-30 08:32 BLOCKING-1 獨立錨點裁定"
+}
